@@ -20,7 +20,7 @@ Install **lefthook** + **gitleaks**. `brew` is macOS-only, so use your platform'
 
 ```toml
 [tools]
-lefthook = "2.1.10"
+lefthook = "2.2.4"
 gitleaks = "8.30.1"
 ```
 

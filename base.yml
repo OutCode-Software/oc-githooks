@@ -2,7 +2,7 @@
 # v6 — implements docs/GIT-FLOW-POLICY.md. Validated by tests/run.sh (lefthook 2.2.1).
 # Distributed via Lefthook `remotes`, version-pinned. Do not fork per-repo.
 
-min_version: 2.0.0
+min_version: 2.2.4   # older Lefthook on Windows breaks every inline check (evilmartians/lefthook#1167)
 assert_lefthook_installed: true
 
 output:
