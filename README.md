@@ -35,7 +35,7 @@ What each stack runs, and the tools it needs, are in the [hooks catalog](docs/HO
 
 ## Add the hooks to a repo
 
-You need Lefthook 2.0 or newer, Gitleaks, and GitHub access to this repo (HTTPS by default; for SSH set `OC_GIT_URL=git@github.com:OutCode-Software/oc-githooks`).
+You need Lefthook 2.2.4 or newer, Gitleaks, and GitHub access to this repo (HTTPS by default; for SSH set `OC_GIT_URL=git@github.com:OutCode-Software/oc-githooks`).
 
 ```bash
 brew install lefthook gitleaks

@@ -4,6 +4,13 @@ All notable changes to oc-githooks. Format loosely follows Keep a Changelog; ver
 
 ## [Unreleased]
 
+### Fixed
+- **Lefthook 2.2.4 is now the minimum** (`min_version` in `base.yml`, was 2.0.0). Before
+  2.2.4, Lefthook on Windows passed `run:` scripts to `sh -c` without escaping their double
+  quotes, so every inline check failed with `-c: line N: syntax error`
+  (evilmartians/lefthook#1167). A project's own `min_version` can't fix this: the remote
+  `base.yml` value wins when the configs merge. README and `docs/INSTALL.md` follow.
+
 ### Docs
 - Git Flow policy 1.2: **CI runs on every PR** (format, lint, type-check, test, build), and
   the CI/CD workflows come from `/outcode-standard:ci`. **How a project deploys is its own
